@@ -1,0 +1,10 @@
+name="himanshu"
+print(type(name))
+age=20
+print(type(age))
+height=5.9
+print(type(height))
+is_student=True
+print(type(is_student))
+isprime=None
+print(type(isprime))
