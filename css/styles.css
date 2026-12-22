@@ -1,0 +1,75 @@
+h1{
+    color:#ffa511;
+    background-color: white;
+    font-family: league spartan;
+    text-align:center;
+    font-size:55px;
+    font-weight:900;
+    letter-spacing:2px;
+    line-height: 1.5;
+    text-decoration: colordouble underline;
+
+
+}
+h2{
+    color:orange;
+}
+h2{
+     background-color: rgb(150, 150, 165);
+    color: white;
+}
+button{
+    background-color: blue;
+    color: white;
+}
+p + h3 {
+    color: rgb(14, 13, 13);
+    background-color:rgb(95, 26, 26);
+    text-decoration: underline;
+
+}
+span>button {
+    background-colorr: rgb(21, 19, 19);
+    color:#ffa511
+
+    
+}
+input[type="text"]{
+    background-color: rgb(216, 226, 214);
+    color:#0b0d0c;
+}
+input[type="password"]{
+    background-color: rgb(203, 197, 209);
+    color:#0f0f14;
+}
+h4{
+    color:blanchedalmond
+}
+#greet{
+    color:aqua;
+}
+.myClass{
+    color:bisque;
+}
+div p{
+    background-color:#0b0d0c;
+}
+.para{
+    background-color:rgb(95, 26, 26);
+}
+p{
+    background-color:rosybrown
+}
+button:hover{
+    background-color:white;
+    color:black;
+
+}
+button:active{
+    background-color:rgb(150, 206, 246);
+    color:rgb(158, 79, 79);
+
+}
+h1::first-letter{
+    color:aqua;
+}

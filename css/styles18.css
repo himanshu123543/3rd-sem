@@ -1,0 +1,28 @@
+.box {
+    height: 150px;
+    width: 150px;
+    border: 2px solid black;
+    text-align: center;
+    line-height: 150px;
+    font-size: 25px;
+}
+
+.one {
+    background-color: aquamarine;
+    position: relative;
+    z-index: 1;
+}
+
+.two {
+    background-color: darksalmon;
+    position: relative;
+    bottom: 50px;
+    z-index: 0;
+}
+
+.three {
+    background-color: lightgreen;
+    position: relative;
+    bottom: 100px;
+    z-index: -1;
+}
